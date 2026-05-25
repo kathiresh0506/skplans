@@ -1,0 +1,58 @@
+const testimonials = [
+  {
+    id: 1,
+    name: 'Priya Ramachandran',
+    location: 'Chennai',
+    avatar: 'https://picsum.photos/seed/person1/100/100',
+    rating: 5,
+    text: 'SK Holidays made our Kerala honeymoon absolutely magical! The houseboat stay in Alleppey was a dream come true. Their team handled every detail flawlessly, and we could just relax and enjoy.',
+    destination: 'Kerala',
+  },
+  {
+    id: 2,
+    name: 'Arjun Mehta',
+    location: 'Bangalore',
+    avatar: 'https://picsum.photos/seed/person2/100/100',
+    rating: 5,
+    text: "We booked the Rajasthan Royal Tour for our family of six, and it exceeded all expectations. SK Holidays arranged incredible heritage hotel stays and a private desert safari. The kids still can't stop talking about it!",
+    destination: 'Rajasthan',
+  },
+  {
+    id: 3,
+    name: 'Sneha Iyer',
+    location: 'Hyderabad',
+    avatar: 'https://picsum.photos/seed/person3/100/100',
+    rating: 4,
+    text: 'Our Bali trip organised by SK Holidays was wonderful. The itinerary struck a perfect balance between adventure and relaxation. The only reason I give 4 stars is I wish it was longer — we wanted to stay forever!',
+    destination: 'Bali',
+  },
+  {
+    id: 4,
+    name: 'Mohammed Farhan',
+    location: 'Coimbatore',
+    avatar: 'https://picsum.photos/seed/person4/100/100',
+    rating: 5,
+    text: 'SK Holidays planned our Dubai group tour perfectly. From the Burj Khalifa visit to the desert safari BBQ night, everything was seamless. Great value for money and their 24/7 support during the trip was reassuring.',
+    destination: 'Dubai',
+  },
+  {
+    id: 5,
+    name: 'Kavitha Sundaram',
+    location: 'Madurai',
+    avatar: 'https://picsum.photos/seed/person5/100/100',
+    rating: 5,
+    text: "I've been booking with SK Holidays for over five years now. Our latest Kashmir trip was breathtaking — the shikara ride on Dal Lake at sunset is a memory I'll cherish forever. Truly the best travel agency in South India.",
+    destination: 'Kashmir',
+  },
+  {
+    id: 6,
+    name: 'Rajesh Krishnan',
+    location: 'Trichy',
+    avatar: 'https://picsum.photos/seed/person6/100/100',
+    rating: 4,
+    text: 'Booked the Andaman package for our anniversary and it was superb. The scuba diving experience at Havelock was a first for us and SK Holidays ensured we had the best instructors. Highly recommend their island tours!',
+    destination: 'Andaman Islands',
+  },
+];
+
+export default testimonials;
